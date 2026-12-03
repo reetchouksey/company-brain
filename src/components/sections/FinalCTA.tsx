@@ -8,7 +8,7 @@ import { DEMO_URL, TOUR_URL } from '../../data/config';
 
 export const FinalCTA: React.FC = () => {
   return (
-    <section className="py-20 md:py-32 relative overflow-hidden">
+    <section id="book-demo" className="py-20 md:py-32 relative overflow-hidden scroll-mt-20">
       <Container>
         <Scroll3DWrap intensity="subtle">
         <div className="relative rounded-3xl md:rounded-[40px] bg-gradient-to-br from-ink-900 via-brain-950 to-ink-950 p-8 sm:p-14 lg:p-20 text-white shadow-2xl overflow-hidden border border-brain-800/40">

@@ -266,10 +266,11 @@ export const FeatureTabs: React.FC = () => {
   return (
     <section
       id="features"
-      className="py-20 md:py-32 bg-ink-50/40 dark:bg-ink-950/30 border-y border-ink-100 dark:border-surface-darkBorder/60"
+      className="py-20 md:py-32 bg-ink-50/40 dark:bg-ink-950/30 border-y border-ink-100 dark:border-surface-darkBorder/60 relative scroll-mt-20"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
+      <div id="product-tour" className="absolute top-0 left-0 w-full h-0 pointer-events-none scroll-mt-20" aria-hidden="true" />
       <Container>
         <SectionHeading
           badge="Unified Platform"
